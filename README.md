@@ -2,7 +2,7 @@
 
 Controls an Android TV or Google TV over ADB, from an Android phone or an iPhone.
 
-**Android: [download TV-ADB-Remote.apk](https://github.com/sameylock/tv-adb-remote/raw/main/TV-ADB-Remote.apk)** (version 1.1). The same APK runs on the phone and on the TV.
+**Android: [download TV-ADB-Remote.apk](https://github.com/sameylock/tv-adb-remote/raw/main/TV-ADB-Remote.apk)** (version 1.2). The same APK runs on the phone and on the TV.
 
 **iPhone: [download TV-ADB-Remote.ipa](https://github.com/sameylock/tv-adb-remote/raw/main/TV-ADB-Remote.ipa)** (version 1.0, iOS 17 or newer). It can't be opened directly on the phone; see [Install on iPhone](#install-on-iphone).
 
@@ -12,6 +12,7 @@ Controls an Android TV or Google TV over ADB, from an Android phone or an iPhone
 - Switches the TV's ADB to TCP port 5555
 - Opens, closes, disables and enables apps, and closes all apps at once
 - Disables Google's setup wizard with one tap (Apps tab), and enables it again. It first checks that the TV won't lose its Wi-Fi or its home screen
+- Turns on Close All with one tap (Home button tab): installs it on the TV if needed and switches it on in Accessibility. Works on Android TV, Google TV and Fire TV, including ones whose settings don't show the switch
 - Installs itself on the TV and turns on an accessibility service for the Home button: open an app you choose, and hold Home to close all apps
 - Works as a remote: arrows, volume, playback, power and typing
 
@@ -56,3 +57,5 @@ The release build is signed with the local debug key, so an APK built on another
 ## Credits
 
 Includes [libadb-android](https://github.com/MuntashirAkon/libadb-android) 3.1.1 by Muntashir Al-Islam, with two changes in `AdbConnection` and `AdbStream`. Its licenses are in `third_party/libadb-android` inside the source ZIP.
+
+Includes [Close All](https://github.com/yinon-mitin/close-all) 1.1 by yinon-mitin, under the MIT licence (`third_party/close-all`).
